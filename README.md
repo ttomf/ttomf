@@ -23,4 +23,4 @@ And I use Arch btw :D
 ![Most used languages](https://github-stats-extended.vercel.app/api/top-langs?username=ttomf&layout=compact&langs_count=8)
 ![Hackatime Stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=60277&api_domain=hackatime.hackclub.com&theme=default&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ttomf&show_icons=true&include_all_commits=true)
-![GitHub Streak](https://streak-stats.demolab.com?user=ttomf)
+![GitHub Streak](https://streak-stats.demolab.com?user=ttomf&card_width=330)
