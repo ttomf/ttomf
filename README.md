@@ -6,17 +6,18 @@ Check out my website [ttomf.cc](https://ttomf.cc)!
 
 ## What I'm working on
 
-- Expanding my knowledge of **Python**, **JavaScript**, **C**, **C++**, **Kotlin**, **Flutter** and other languages.
+- Expanding my knowledge of **Python**, **JavaScript**, **C**, **C++**, **Rust**, **Kotlin**, **Flutter** and other languages.
 - Building projects with [microcontrollers](https://github.com/ttomf/microfast).
 - Streaming PC VR games to my [phone](https://github.com/ttomf/monado-phone) over Wi-Fi, with 6DOF and hand tracking.
 - Training [local AI](https://github.com/ttomf/neural-network) models and experimenting with LLM fine-tuning.
-- Developing games with my friends while learning **pixel art** and **low-poly modeling**.
+- Creating [apps](https://github.com/ttomf/bakalite) that help with everyday tasks.
+- Developing games with my friends while learning pixel art and low-poly modeling.
 
 ## Other interests
 
 I also enjoy mathematics, physics, 3D printing & modeling, piano and taekwondo.
 
-And I use Arch btw :D
+And I use Arch btw
 
 ## Some Stats
 
